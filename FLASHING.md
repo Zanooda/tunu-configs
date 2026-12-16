@@ -2,6 +2,8 @@
 
 `tunu-flash.py` uses Python 3's standard library and runs on the MDB. Confirm the vehicle is stationary and locked before powering the ECU. Do not upload while riding.
 
+For a TUNU 7.00 controller with a suspected missing bootloader, see [Bootloader recovery over CAN](tools/bootloader/README.md). Lisp uploads do not require a bootloader.
+
 ## Build with imports
 
 Build offline before connecting to a scooter:
