@@ -72,8 +72,8 @@ def load_boost_policy(path):
         raise ValueError('power_max_w must be a positive finite number')
     amps = settings.get('dual_current_a', 150)
     if (isinstance(amps, bool) or not isinstance(amps, (int, float))
-            or not math.isfinite(amps) or not 80 <= amps <= 150):
-        raise ValueError('dual_current_a must be between 80 and 150 A')
+            or not math.isfinite(amps) or not 80 <= amps <= 170):
+        raise ValueError('dual_current_a must be between 80 and 170 A')
     single = settings.get('single_current_a', 80)
     if (isinstance(single, bool) or not isinstance(single, (int, float))
             or not math.isfinite(single) or not 1 <= single <= 85):

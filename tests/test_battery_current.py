@@ -175,10 +175,10 @@ class ConfigTests(unittest.TestCase):
                 path.write_text(json.dumps({'power_max_w': value}))
                 with self.assertRaises(ValueError):
                     policy.load_limits(path)
-            for value in (80, 120, 150):
+            for value in (80, 120, 150, 170):
                 path.write_text(json.dumps({'power_max_w': 7000, 'dual_current_a': value}))
                 self.assertEqual(policy.load_limits(path), (7000, value))
-            for value in (None, True, '120', 79, 151, float('nan')):
+            for value in (None, True, '120', 79, 171, float('nan')):
                 path.write_text(json.dumps({'dual_current_a': value}))
                 with self.assertRaises(ValueError):
                     policy.load_limits(path)

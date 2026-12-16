@@ -82,7 +82,7 @@ Without `/data/extensions/battery-current.json`, the helper preserves the existi
 {"power_max_w": 7000, "dual_current_a": 120}
 ```
 
-Both fields are optional. `dual_current_a` accepts 80 to 150 A; single-pack operation remains limited to 80 A. This is a fixed ceiling, not a timed boost or continuous/peak-current policy.
+Both fields are optional. `dual_current_a` accepts 80 to 170 A (above 150 A it needs firmware with the 170 A input ceiling); single-pack operation remains limited to 80 A. This is a fixed ceiling, not a timed boost or continuous/peak-current policy.
 
 The helper reapplies these limits after power-on and battery-state changes. Motor current, regenerative limits, thermal protection and motor calibration are unchanged. A power ceiling and battery-current ceiling both apply: at 55 V, 5 kW corresponds to about 91 A and 8 kW to about 145 A. The 80 A single-pack limit still bounds battery draw when an 8 kW power ceiling is configured.
 
